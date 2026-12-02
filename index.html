@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Press kit for Coalateral Damage, a hands-on mining management roguelite by Subtle Embrace. Free demo out now on Steam.">
+<meta property="og:title" content="Coalateral Damage Press Kit">
+<meta property="og:description" content="Fact sheet, trailer, screenshots and logos. Free demo out now on Steam.">
+<meta property="og:image" content="thumb.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/art/subtle-embrace-logo-380x264.png">
+<title>Coalateral Damage Press Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}
+/* VOICE work: a press kit people grab files from
+   IDEA the game's own mine-shop panels: dark steel, gold trim, pixel lettering
+   PICTURE the key art with the logo, full width
+   COLOUR coal-dark ground, warm ink, gold for actions, orange for highlights
+   TYPE Pixelify Sans + Inter
+   LAYOUT hero art, then description with the big download beside facts; screenshots, trailer and logos below */
+:root{color-scheme:dark;--bg:#120e0c;--panel:#1c1714;--panel2:#241d19;--ink:#efe6d8;--dim:#ab9d8b;--gold:#f6b23c;--orange:#e8742a;--line:#3a2f27}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold)}
+img{display:block;image-rendering:pixelated}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:#0b0807;border-bottom:3px solid var(--gold)}
+.hero img{width:100%;height:auto;max-height:560px;object-fit:cover}
+h1,h2,h3{font-family:'Pixelify Sans',Inter,sans-serif;font-weight:700;line-height:1.1;letter-spacing:0;margin:0}
+h1{font-size:clamp(30px,4.4vw,46px);color:var(--gold)}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:6px}
+h3{font-size:20px}
+.sub{color:var(--dim);margin:0 0 18px}
+.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.lede{font-size:clamp(17px,1.6vw,19px);margin:14px 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font:600 15px/1 Inter,sans-serif;display:inline-flex;align-items:center;gap:8px;padding:13px 18px;border-radius:4px;border:2px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer;text-decoration:none;min-height:46px}
+.btn:hover{background:color-mix(in srgb,var(--gold) 14%,transparent)}
+.btn:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.btn.big{background:var(--gold);color:#1b120a}
+.btn.big:hover{background:#ffc75e}
+.btn small{font-weight:400;opacity:.8}
+.note{color:var(--dim);font-size:14px;margin-top:10px}
+.facts{background:var(--panel);border:2px solid var(--line);border-top:3px solid var(--orange);border-radius:4px;padding:18px 20px}
+.facts dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:9px 18px;margin:12px 0 0}
+.facts dt{color:var(--dim)}
+.facts dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:8px}
+.card{background:var(--panel);border:2px solid var(--line);border-radius:4px;padding:16px}
+.card img{width:100%;height:auto;margin-bottom:12px}
+.card p{margin:0;color:var(--ink)}
+.alt{background:var(--panel)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}
+.video{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px;align-items:start}
+video{width:100%;aspect-ratio:16/9;background:#000;border:2px solid var(--line);border-radius:4px;display:block}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.shot{background:var(--panel);border:2px solid var(--line);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.shot button.view{border:0;padding:0;background:none;cursor:zoom-in;display:block}
+.shot .view img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;image-rendering:auto}
+.shot .row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px}
+.shot .row span{color:var(--dim);font-size:14px}
+.mini{font:600 13px/1 Inter,sans-serif;padding:9px 12px;border-radius:3px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer;min-height:36px;white-space:nowrap}
+.mini:hover{border-color:var(--gold);color:var(--gold)}
+.art{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.art .pv{aspect-ratio:16/9;display:grid;place-items:center;padding:14px;background:#0b0807}
+.art .pv.chk{background:repeating-conic-gradient(#2a2420 0 25%,#1d1815 0 50%) 0 0/20px 20px}
+.art .pv img{max-width:100%;max-height:100%;width:auto;height:auto}
+.wide{grid-column:span 2}
+.wide .pv{aspect-ratio:auto;height:100%;min-height:160px}
+.wide .pv img{width:100%;height:auto;object-fit:contain}
+footer{border-top:2px solid var(--line);color:var(--dim);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px;justify-content:space-between}
+footer img{height:44px;width:auto}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--panel2);border:2px solid var(--gold);color:var(--ink);padding:10px 16px;border-radius:4px;font-size:14px;max-width:calc(100vw - 32px)}
+.lb{position:fixed;inset:0;background:rgba(5,3,2,.92);display:grid;place-items:center;padding:max(3vw,16px);z-index:5}
+.lb img{max-width:100%;max-height:calc(100vh - 110px);image-rendering:auto;border:2px solid var(--line)}
+.lb .bar{display:flex;gap:10px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+@media(max-width:900px){.top,.video{grid-template-columns:minmax(0,1fr)}.shots,.art{grid-template-columns:repeat(2,minmax(0,1fr))}.feat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.shots,.art{grid-template-columns:minmax(0,1fr)}.wide{grid-column:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero"><img src="img/hero.jpg" alt="The Coalateral Damage logo on the title screen" width="1920" height="600"></header>
+
+<section class="band"><div class="wrap top">
+  <div>
+    <h1>Coalateral Damage</h1>
+    <p class="lede">A hands-on mining management roguelite. Dig coal, haul it to the belt and beat the shift clock while keeping up with repairs. Buy machines, upgrades and a crew. The quota climbs, and so does your debt, while the mine fights back with cave-ins, rats, thieves and worse. Owe too much and it's over.</p>
+    <div class="btns">
+      <button class="btn big" data-zip="all">Download the press kit <small>ZIP, about 7 MB</small></button>
+      <a class="btn" href="https://store.steampowered.com/app/4563130/Coalateral_Damage/">Steam page and free demo</a>
+    </div>
+    <p class="note">The zip has every screenshot, logo and the fact sheet. The demo is out now and free on Steam. For keys or questions, email subtle_embrace_support@proton.me.</p>
+  </div>
+  <aside class="facts">
+    <h3>Fact sheet</h3>
+    <dl>
+      <dt>Developer</dt><dd>Subtle Embrace</dd>
+      <dt>Genre</dt><dd>Mining management roguelite</dd>
+      <dt>Platforms</dt><dd>Windows, Linux (Steam)</dd>
+      <dt>Release</dt><dd>TBA</dd>
+      <dt>Price</dt><dd>TBA</dd>
+      <dt>Demo</dt><dd>Out now, free (Dec 1, 2026)</dd>
+      <dt>Controllers</dt><dd>Full controller support</dd>
+      <dt>Tagline</dt><dd>Dig Deep. Owe Deeper.</dd>
+      <dt>Press contact</dt><dd><a href="mailto:subtle_embrace_support@proton.me">subtle_embrace_support@proton.me</a><br><a href="mailto:xxgriefxx@gmail.com">xxgriefxx@gmail.com</a></dd>
+    </dl>
+    <p class="note" style="margin-bottom:0"><button class="mini" data-dl="dl/fact-sheet.txt">Fact sheet as text</button></p>
+  </aside>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="feat">
+    <div class="card"><img src="img/DigHaulSurvive.png" alt="Dig, haul, survive" width="616" height="74"><p>Drive the scoop, fill the feeder, keep the belt moving and make quota before the shift whistle.</p></div>
+    <div class="card"><img src="img/EveryDay.png" alt="Every day is a new disaster" width="616" height="74"><p>Cave-ins, rats chewing the cables, copper thieves, surprise inspections, and a late-night salesman whose deals always have a catch.</p></div>
+    <div class="card"><img src="img/YourCrewYourCall.png" alt="Your crew, your call" width="616" height="74"><p>Hire miners, decide who does what, and keep them on their feet.</p></div>
+  </div>
+  <p class="note">The demo covers the first week and a bit of a new mine, up to eight shifts.</p>
+</div></section>
+
+<section class="band alt" id="trailer"><div class="wrap video">
+  <video controls preload="metadata" poster="img/poster.jpg" src="video/coalateral-damage-trailer-1080p-web.mp4"></video>
+  <div>
+    <h2>Trailer</h2>
+    <p class="sub">1:34, 1080p.</p>
+    <div class="btns"><button class="btn" data-dl="video/coalateral-damage-trailer-1080p-web.mp4">Download <small>MP4, 13 MB</small></button></div>
+    <p class="note">This is a web copy. The full-quality trailer plays on the <a href="https://store.steampowered.com/app/4563130/Coalateral_Damage/">Steam page</a>.</p>
+  </div>
+</div></section>
+
+<section class="band" id="screenshots"><div class="wrap">
+  <div class="head"><div><h2>Screenshots</h2><p class="sub" style="margin:0">1920 × 1080 PNG. Click one to see it full size.</p></div>
+  <button class="btn" data-zip="shots">All screenshots <small>ZIP, about 7 MB</small></button></div>
+  <div class="shots" id="shots"></div>
+</div></section>
+
+<section class="band alt" id="logos"><div class="wrap">
+  <div class="head"><div><h2>Logos and art</h2><p class="sub" style="margin:0">From the title screen, scaled up in whole steps so nothing is stretched.</p></div>
+  <button class="btn" data-zip="art">All logos and art <small>ZIP, under 1 MB</small></button></div>
+  <div class="art" id="art"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <img src="img/art/subtle-embrace-logo-380x264.png" alt="Subtle Embrace" width="380" height="264">
+  <span>Coalateral Damage © 2026 Subtle Embrace. Press: subtle_embrace_support@proton.me or xxgriefxx@gmail.com. Screenshots, logos and the trailer may be used in coverage of the game.</span>
+</div></footer>
+
+<script>
+{
+const SHOTS=[
+ ['daily-shaft','The Daily Shaft, read before every shift'],
+ ['belt-and-hopper','Feeding the belt'],
+ ['shuttle','The shuttle on the haul road'],
+ ['engine-hot','Making quota with the engine hot'],
+ ['shift-over','Shift over, the belt drains'],
+ ['rock-golem','Something drops in at 61 m'],
+ ['oddity-find','Digging up an oddity'],
+ ['rats-and-timbers','Rats, timbers and a long tunnel'],
+ ['continuous-miner','The continuous miner'],
+ ['supply-shop',"Heckert's Mine Supply"],
+ ['crew','Setting what each miner does'],
+ ['late-night-deals',"Mr. Greene's late-night deals"]];
+const ART=[
+ ['title-art-1920x1080','Title screen art','1920 × 1080',false,false,'img/art/coalateral-damage-title-art-3840x2160.png'],
+ ['logo-1324x664','Logo, transparent','1324 × 664',true],
+ ['logo-2648x1328','Logo, transparent, large','2648 × 1328',true],
+ ['logo-on-dark-1920x1080','Logo on dark','1920 × 1080',false],
+ ['title-background-1920x1080','Title background, no logo','1920 × 1080',false],
+ ['../art/subtle-embrace-logo-380x264','Studio logo','380 × 264',true]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('shots').innerHTML=SHOTS.map(([n,t])=>{const f='img/shots/coalateral-damage-'+n+'.png';return `<figure class="shot" style="margin:0"><button class="view" data-full="${f}" data-cap="${esc(t)}" aria-label="View ${esc(t)} full size"><img src="img/thumbs/${n}.jpg" alt="${esc(t)}" loading="lazy" width="960" height="540"></button><div class="row"><span>${esc(t)}</span><button class="mini" data-dl="${f}">PNG</button></div></figure>`}).join('');
+document.getElementById('art').innerHTML=ART.map(([n,t,sz,chk,wide,big])=>{const f=n.startsWith('../')?'img/art/'+n.slice(7)+'.png':'img/art/coalateral-damage-'+n+'.png';return `<figure class="shot${wide?' wide':''}" style="margin:0"><div class="pv${chk?' chk':''}"><img src="${f}" alt="${esc(t)}"></div><div class="row"><span>${esc(t)}, ${sz}</span><span style="display:flex;gap:6px">${big?`<button class="mini" data-dl="${big}">4K</button>`:''}<button class="mini" data-dl="${f}">PNG</button></span></div></figure>`}).join('');
+
+let downloads=null, toastT=0;
+function toast(msg){let t=document.querySelector('.toast');if(!t){t=document.createElement('div');t.className='toast';t.setAttribute('role','status');document.body.appendChild(t)}t.textContent=msg;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{t.hidden=true},3500)}
+async function grab(url){
+  const name=url.split('/').pop();
+  if(!downloads){const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();return}
+  try{toast('Getting '+name+'…');const r=await fetch(url);if(!r.ok)throw new Error();const b=await r.blob();await downloads.save({filename:name,data:b});toast('Saved '+name)}
+  catch(e){const c=e&&e.code;if(c==='declined')toast('Download cancelled');else if(c==='rate_limited')toast('One download at a time. Try again in a moment.');else toast("Couldn't download "+name+" here. Open it full size and save it instead.")}
+}
+const shotFiles=()=>SHOTS.map(([n])=>'img/shots/coalateral-damage-'+n+'.png');
+const artFiles=()=>[...new Set([...document.querySelectorAll('#art [data-dl]')].map(b=>b.dataset.dl))];
+function zip(kind){grab('dl/'+{all:'coalateral-damage-press-kit.zip',shots:'coalateral-damage-screenshots.zip',art:'coalateral-damage-logos.zip'}[kind])}
+document.addEventListener('click',e=>{
+  const zb=e.target.closest('[data-zip]');if(zb){e.preventDefault();zip(zb.dataset.zip);return}
+  const d=e.target.closest('[data-dl]');if(d){e.preventDefault();grab(d.dataset.dl);return}
+  const v=e.target.closest('[data-full]');if(v){openLb(v.dataset.full,v.dataset.cap);return}
+  const lb=document.querySelector('.lb');if(lb&&(e.target===lb||e.target.closest('[data-close]')))lb.remove();
+});
+function openLb(src,cap){
+  const lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-label',cap);
+  lb.innerHTML=`<div><img src="${esc(src)}" alt="${esc(cap)}"><div class="bar"><button class="btn big" data-dl="${esc(src)}">Download PNG</button><button class="btn" data-close>Close</button></div></div>`;
+  document.body.appendChild(lb);lb.querySelector('[data-close]').focus();
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('.lb')?.remove()});
+}
+</script>
+</body>
+</html>
